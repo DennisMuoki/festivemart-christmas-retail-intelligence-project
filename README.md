@@ -10,10 +10,6 @@ An end-to-end Power BI project analysing FestiveMart’s 2025 sales data to unde
 
 The project turns three Excel files into an interactive report with four pages: **Home**, **Overview**, **Products**, and **Details**.
 
-This repository is based on [“Beyond the Christmas Rush: Uncovering Retail Sales and Profit Trends with Power BI”](https://medium.com/@infolinkmuoki/beyond-the-christmas-rush-uncovering-retail-sales-and-profit-trends-with-power-bi-cf0c4606bf20), written by [Dennis Muoki](https://medium.com/@infolinkmuoki).
-
-> **Accuracy note:** The source article publishes the Power BI workflow, screenshots, and documented results. It does not publish the original `.pbix`, the three source workbooks, or full row-level data. The included Excel file is a documentation companion containing only information explicitly published in the article.
-
 ## Table of contents
 
 - [Project overview](#project-overview)
@@ -447,5 +443,3 @@ The analysis covers one year, so it cannot establish whether the seasonal patter
 
 - [Original Christmas retail article](https://medium.com/@infolinkmuoki/beyond-the-christmas-rush-uncovering-retail-sales-and-profit-trends-with-power-bi-cf0c4606bf20)
 - [Dennis Muoki on Medium](https://medium.com/@infolinkmuoki)
-
-The second URL supplied with the request is a separate UK Rail Power BI article and is not used in this repository, so the project remains scoped to FestiveMart retail intelligence. The screenshots in `Images/` were downloaded from the image URLs embedded in the Christmas retail article. See [`ATTRIBUTION.md`](ATTRIBUTION.md) for the exact source mapping.
