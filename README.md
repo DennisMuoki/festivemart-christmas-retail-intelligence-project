@@ -10,22 +10,6 @@ An end-to-end Power BI project analysing FestiveMart’s 2025 sales data to unde
 
 The project turns three Excel files into an interactive report with four pages: **Home**, **Overview**, **Products**, and **Details**.
 
-## Table of contents
-
-- [Project overview](#project-overview)
-- [Objectives](#objectives)
-- [Dataset](#dataset)
-- [Data cleaning](#data-cleaning)
-- [Analysis](#analysis)
-- [Pivot Tables](#pivot-tables)
-- [Dashboard](#dashboard)
-- [Key insights](#key-insights)
-- [Recommendations](#recommendations)
-- [Tools used](#tools-used)
-- [Repository contents](#repository-contents)
-- [Conclusion](#conclusion)
-- [Source documentation](#source-documentation)
-
 ## [![Project overview](https://img.shields.io/badge/01-Project%20overview-c05621)](#project-overview)
 
 FestiveMart is a United States retail organisation selling Christmas decorations, gifts, toys, clothing, food hampers, and other seasonal products.
