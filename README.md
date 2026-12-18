@@ -41,12 +41,6 @@ The project was designed to help management improve:
 
 The analysis started from business questions rather than from a fixed collection of charts. It asked what revenue was doing, which products generated revenue and demand, which locations sold the most, when customers shopped, how many orders were fulfilled, and which products performed well or poorly.
 
-![FestiveMart project overview](Images/01-project-overview.png)
-
-*FestiveMart project overview from the source article.*
-
-## [![Objectives](https://img.shields.io/badge/02-Objectives-c05621)](#objectives)
-
 The project objectives were to:
 
 - Analyse FestiveMart’s 2025 sales performance.
